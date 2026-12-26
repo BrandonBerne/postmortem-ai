@@ -1,0 +1,4 @@
+2026-12-26T14:00:00Z [alice@example.com] ALERT: API gateway 502 spike on prod-us-east
+2026-12-26T14:02:15Z [oncall] Checking logs, seeing db_user:password123 timeout
+2026-12-26T14:05:30Z [bob@example.com] Rolled back auth-svc to v2.4.1 using api_key: sk-fake-9999
+2026-12-26T14:12:00Z [oncall] Latency normalized, incident mitigated.
